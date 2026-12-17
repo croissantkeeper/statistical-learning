@@ -39,3 +39,7 @@
 - 书中 Python 实验所用的 `ISLP` 包：https://islp.readthedocs.io
 
 这是个人学习笔记，用自己的话整理，不隶属于原书作者或出版方。原书内容的版权归原作者所有。欢迎提 issue 指出错误。
+
+## 许可证
+
+本仓库的笔记内容采用[知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)发布：可以自由转载、改编，也可以用于商业用途，但需要注明作者、附上本仓库链接，并说明是否做了修改。

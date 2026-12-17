@@ -39,3 +39,7 @@ Study notes on *An Introduction to Statistical Learning, with Applications in Py
 - The `ISLP` package used in the book's Python labs: https://islp.readthedocs.io
 
 These are personal study notes written in my own words. They are not affiliated with the book's authors or publisher, and the book's content remains the copyright of its authors. Issues pointing out mistakes are welcome.
+
+## License
+
+The notes in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them for any purpose, including commercially, as long as you give appropriate credit (the author and a link to this repository) and indicate if changes were made.
